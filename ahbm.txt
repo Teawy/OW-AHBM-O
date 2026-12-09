@@ -96,7 +96,7 @@ settings
 			{
 				Ammunition Clip Size Scalar: 50%
 				Coach Gun Cooldown Time: 50%
-				Coach Gun Knockback Scalar Enemy: 40%
+				Coach Gun Knockback Scalar Enemy: 50%
 				Damage Received: 36%
 				Dynamite Cooldown Time: 83%
 				Dynamite Fuse Time Scalar: 83%
@@ -371,7 +371,7 @@ settings
 			Hazard
 			{
 				Ammunition Clip Size Scalar: 37.5%
-				Damage Dealt: 190%
+				Damage Dealt: 203.5%
 				Healing Received: 25%
 				Health: 200%
 				Jagged Wall Cooldown Time: 183%
@@ -384,6 +384,12 @@ settings
 				Spike Guard Resource Regeneration: 90%
 				Ultimate Generation - Combat Downpour: 110%
 				Violent Leap Cooldown Time: 50%
+			}
+
+			Hudson
+			{
+				Health: 363.63636%
+				Passive Health Regeneration: On
 			}
 
 			Illari
@@ -630,7 +636,7 @@ settings
 				Biotic Orb Max Healing Scalar: 500%
 				Damage Dealt: 222%
 				Damage Received: 50%
-				Fade Cooldown Time: 42%
+				Fade Cooldown Time: 36%
 				Healing Dealt: 190%
 				Healing Received: 10%
 				Health: 266.66625%
@@ -761,7 +767,7 @@ settings
 			Shion
 			{
 				Ammunition Clip Size Scalar: 50%
-				Damage Dealt: 143%
+				Damage Dealt: 131%
 				Damage Received: 36%
 				Evade Cooldown Time: 200%
 				Execution Cooldown Time: 40%
@@ -973,7 +979,7 @@ settings
 				Damage Dealt: 116%
 				Damage Received: 55%
 				Healing Received: 10%
-				Health: 138.46207%
+				Health: 128%
 				Jump Pack Acceleration Scalar: 90%
 				Jump Pack Cooldown Time: 35%
 				Jump Pack Knockback Scalar: 90%
@@ -990,7 +996,7 @@ settings
 			Wrecking Ball
 			{
 				Adaptive Shield Cooldown Time: 27%
-				Ammunition Clip Size Scalar: 25%
+				Ammunition Clip Size Scalar: 28.5%
 				Damage Dealt: 275%
 				Damage Received: 48%
 				Grappling Claw Cooldown Time: 200%
@@ -1158,7 +1164,7 @@ settings
 				Healing Received: 40%
 				Health: 200%
 				Passive Health Regeneration: On
-				Repair Pack Cooldown Time: 80%
+				Repair Pack Cooldown Time: 66%
 				Role Passives: Off
 				Shield Bash Cooldown Time: 500%
 				Shield Bash Knockback Scalar: 80%
@@ -1194,7 +1200,7 @@ settings
 				Propulsors Maximum Time: 120%
 				Propulsors Recharge Rate: 60%
 				Role Passives: Off
-				Surging Strike Knockback Scalar: 16%
+				Surging Strike Knockback Scalar: 60%
 				Ultimate Generation - Combat Limit Break: 125%
 				Ultimate Generation - Passive Limit Break: 50%
 			}
@@ -1366,11 +1372,17 @@ settings
 				Violent Leap Distance: 150%
 			}
 
+			Hudson
+			{
+				Health: 200%
+				Passive Health Regeneration: On
+			}
+
 			Illari
 			{
 				Ammunition Clip Size Scalar: 28%
 				Damage Dealt: 80%
-				Healing Dealt: 10%
+				Healing Dealt: 12%
 				Healing Pylon Cooldown Time: 72%
 				Health: 80%
 				Outburst Cooldown Time: 150%
@@ -1576,7 +1588,7 @@ settings
 				Biotic Orb Cooldown Time: 188%
 				Biotic Orb Max Damage Scalar: 40%
 				Damage Dealt: 60%
-				Fade Cooldown Time: 150%
+				Fade Cooldown Time: 128.5%
 				Healing Dealt: 50%
 				Healing Received: 85%
 				Health: 111.11072%
@@ -1693,7 +1705,7 @@ settings
 			Shion
 			{
 				Ammunition Clip Size Scalar: 66%
-				Damage Dealt: 85%
+				Damage Dealt: 80%
 				Evade Distance Scalar: 150%
 				Execution Cooldown Time: 200%
 				Healing Received: 80%
@@ -1878,10 +1890,10 @@ settings
 			Winston
 			{
 				Ammunition Clip Size Scalar: 30%
-				Barrier Projector Cooldown Time: 200%
+				Barrier Projector Cooldown Time: 154.545%
 				Damage Dealt: 66%
 				Healing Received: 40%
-				Health: 107.6922%
+				Health: 100%
 				Jump Pack Cooldown Time: 140%
 				Jump Pack Knockback Scalar: 16%
 				Passive Health Regeneration: On
@@ -1902,7 +1914,7 @@ settings
 				Health: 125%
 				Minefield Knockback Scalar: 0%
 				Passive Health Regeneration: On
-				Piledriver Cooldown Time: 200%
+				Piledriver Cooldown Time: 228.5%
 				Role Passives: Off
 				Ultimate Duration: 90%
 				Ultimate Generation - Combat Minefield: 135%
@@ -6647,7 +6659,7 @@ rule("CORE: INITIALIZE ROLES (GLOBAL A)")
 
 	actions
 	{
-		Global.A[1] = Array(Hero(Brigitte), Hero(Domina), Hero(D.Mon), Hero(Reinhardt), Hero(Sigma), Hero(Winston), Hero(Ramattra));
+		Global.A[1] = Array(Hero(Brigitte), Hero(Domina), Hero(D.Mon), Hero(Reinhardt), Hero(Sigma), Hero(Winston), Hero(Ramattra), Hero(Hudson));
 		Global.A[2] = Array(Hero(Doomfist), Hero(Junkrat), Hero(Junker Queen), Hero(Cassidy), Hero(Mei), Hero(Emre), Hero(Orisa), Hero(
 			Roadhog), Hero(Symmetra), Hero(Wrecking Ball), Hero(Mauga), Hero(Hazard), Hero(Vendetta), Hero(Venture));
 		Global.A[3] = Array(Hero(Echo), Hero(Widowmaker), Hero(Tracer), Hero(Sojourn), Hero(Ashe), Hero(Bastion), Hero(Reaper), Hero(
@@ -7476,7 +7488,7 @@ rule("MAPS: set threshold list 1")
 	{
 		Skip If(Current Map != Map(Black Forest) && Current Map != Map(Black Forest Winter), 1);
 		Global.Enviro_Threshold = 8.500;
-		Skip If(Current Map != Map(Blizzard World) && Current Map != Map(Blizzard World Winter), 1);
+		Skip If(Current Map != Map(Blizzard World), 1);
 		Global.Enviro_Threshold = -2.750;
 		Skip If(Current Map != Map(Castillo), 1);
 		Global.Enviro_Threshold = 31;
@@ -10900,7 +10912,9 @@ rule("CORE: (BOSS) WINSTON - HEALTH")
 	{
 		Remove Health Pool From Player(Global.BOSS_HealthPools[0]);
 		Remove Health Pool From Player(Global.BOSS_HealthPools[1]);
-		Add Health Pool To Player(Event Player, Armor, 17.305, True, False);
+		Add Health Pool To Player(Event Player, Health, 23, True, False);
+		Global.BOSS_HealthPools[0] = Last Created Health Pool;
+		Add Health Pool To Player(Event Player, Armor, 19, True, False);
 		Global.BOSS_HealthPools[1] = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
@@ -10925,11 +10939,13 @@ rule("CORE: (BOSS) WINSTON - RAGE HP")
 
 	actions
 	{
-		Set Max Health(Event Player, 90.605);
+		Remove Health Pool From Player(Global.BOSS_HealthPools[2]);
+		Add Health Pool To Player(Event Player, Health, 4, True, False);
+		Global.BOSS_HealthPools[2] = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 		Wait Until(!Is Using Ultimate(Event Player), 4.100);
-		Set Max Health(Event Player, 100);
+		Remove Health Pool From Player(Global.BOSS_HealthPools[2]);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
@@ -12729,6 +12745,7 @@ rule("CORE: (TEAM) D.MON: MECH HEALTH")
 		Heal(Event Player, Null, 10000);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
+		Event Player.Ability_Bool = False;
 	}
 }
 
@@ -14353,18 +14370,16 @@ rule("CORE: (TEAM) WINSTON: HEALTH / SIZE")
 	{
 		Start Scaling Player(Event Player, 1, False);
 		Start Scaling Barriers(Event Player, 0.750, False);
-		Remove Health Pool From Player(Event Player.armour_pool);
+		
 		Remove Health Pool From Player(Event Player.health_pool);
-		Add Health Pool To Player(Event Player, Health, 7.693, True, False);
+		Add Health Pool To Player(Event Player, Health, 25, True, False);
 		Event Player.health_pool = Last Created Health Pool;
-		Add Health Pool To Player(Event Player, Armor, 5.770, True, False);
-		Event Player.armour_pool = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
 }
 
-rule("CORE: (TEAM) WINSTON: OFF RAGE +SHIELDS")
+rule("CORE: (TEAM) WINSTON: OFF RAGE ADD SHIELDS+ARMOR")
 {
 	event
 	{
@@ -14380,17 +14395,19 @@ rule("CORE: (TEAM) WINSTON: OFF RAGE +SHIELDS")
 
 	actions
 	{
+		Remove Health Pool From Player(Event Player.armour_pool);
 		Remove Health Pool From Player(Event Player.shield_pool);
-		Set Max Health(Event Player, 100);
+		Add Health Pool To Player(Event Player, Armor, 25, True, False);
+		Event Player.armour_pool = Last Created Health Pool;
 		Add Health Pool To Player(Event Player, Shields, 100, True, False);
 		Event Player.shield_pool = Last Created Health Pool;
-		Heal(Event Player, Null, 100);
+		Heal(Event Player, Null, 250);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
 }
 
-rule("CORE: (TEAM) WINSTON: ON RAGE X-SHIELDS")
+rule("CORE: (TEAM) WINSTON: ON RAGE REMOVE SHIELDS+ARMOR")
 {
 	event
 	{
@@ -14406,9 +14423,8 @@ rule("CORE: (TEAM) WINSTON: ON RAGE X-SHIELDS")
 
 	actions
 	{
+		Remove Health Pool From Player(Event Player.armour_pool);
 		Remove Health Pool From Player(Event Player.shield_pool);
-		Set Max Health(Event Player, 93.18965);
-		Heal(Event Player, Null, 10);
 	}
 }
 
@@ -19622,6 +19638,35 @@ rule("CORE: (BOSS) ALL - DAMAGE RECEIVED")
 	{
 		Global.BossDamageReceived = 100;
 		Set Damage Received(Event Player, Global.BossDamageReceived);
+	}
+}
+
+rule("CORE: (TEAM) D.MON SURGING STRIKE COOLDOWN")
+{
+	event
+	{
+		Ongoing - Each Player;
+		All;
+		D.Mon;
+	}
+
+	conditions
+	{
+		Is Button Held(Event Player, Button(Primary Fire)) == True;
+		Is Button Held(Event Player, Button(Secondary Fire)) == True;
+		Is Alive(Event Player) == True;
+	}
+
+	actions
+	{
+		Wait(0.500, Ignore Condition);
+		If(Ability Cooldown(Event Player, Button(Primary Fire)) > 0 && Event Player.Ability_Bool == False);
+			Set Ability Cooldown(Event Player, Button(Primary Fire), 25);
+			Event Player.Ability_Bool = True;
+			Wait Until(Ability Cooldown(Event Player, Button(Primary Fire)) == 0, 25);
+			Abort If(Hero Of(Event Player) != Hero(D.Mon));
+			Event Player.Ability_Bool = False;
+		End;
 	}
 }
 
