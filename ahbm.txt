@@ -96,7 +96,7 @@ settings
 			{
 				Ammunition Clip Size Scalar: 50%
 				Coach Gun Cooldown Time: 50%
-				Coach Gun Knockback Scalar Enemy: 40%
+				Coach Gun Knockback Scalar Enemy: 50%
 				Damage Received: 36%
 				Dynamite Cooldown Time: 83%
 				Dynamite Fuse Time Scalar: 83%
@@ -219,6 +219,19 @@ settings
 				Ultimate Generation - Combat Self-Destruct: 100%
 				Ultimate Generation - Passive Self-Destruct: 0%
 				Ultimate Generation Self-Destruct: 50%
+			}
+
+			Doctrine
+			{
+				Damage Dealt: 208.333%
+				Health: 400%
+				Infuse Cooldown Time: 10%
+				Invigorating Drones: Off
+				Passive Health Regeneration: On
+				Role Passives: Off
+				Shrouded Momentum Cooldown Time: 37.5%
+				Shrouded Momentum Duration Scalar: 161%
+				Ultimate Generation - Passive Deliverance: 0%
 			}
 
 			Domina
@@ -358,7 +371,7 @@ settings
 			Hazard
 			{
 				Ammunition Clip Size Scalar: 37.5%
-				Damage Dealt: 190%
+				Damage Dealt: 203.5%
 				Healing Received: 25%
 				Health: 200%
 				Jagged Wall Cooldown Time: 183%
@@ -371,6 +384,26 @@ settings
 				Spike Guard Resource Regeneration: 90%
 				Ultimate Generation - Combat Downpour: 110%
 				Violent Leap Cooldown Time: 50%
+			}
+
+			Hudson
+			{
+				Ammunition Clip Size Scalar: 80%
+				Damage Dealt: 225%
+				Damage Received: 40%
+				Healing Received: 10%
+				Health: 363.63636%
+				High Line Cooldown Time: 50%
+				High Line Duration Scalar: 250%
+				Jump Vertical Speed: 110%
+				Movement Gravity: 90%
+				Movement Speed: 110%
+				Passive Health Regeneration: On
+				Role Passives: On
+				Roughhouse Cooldown Time: 50%
+				Ultimate Generation - Combat Lights Out: 150%
+				Ultimate Generation - Passive Lights Out: 0%
+				Weatherproof Cooldown Time: 150%
 			}
 
 			Illari
@@ -617,7 +650,7 @@ settings
 				Biotic Orb Max Healing Scalar: 500%
 				Damage Dealt: 222%
 				Damage Received: 50%
-				Fade Cooldown Time: 42%
+				Fade Cooldown Time: 36%
 				Healing Dealt: 190%
 				Healing Received: 10%
 				Health: 266.66625%
@@ -747,7 +780,7 @@ settings
 			Shion
 			{
 				Ammunition Clip Size Scalar: 50%
-				Damage Dealt: 143%
+				Damage Dealt: 131%
 				Damage Received: 36%
 				Evade Cooldown Time: 200%
 				Execution Cooldown Time: 20%
@@ -958,7 +991,7 @@ settings
 				Damage Dealt: 116%
 				Damage Received: 55%
 				Healing Received: 10%
-				Health: 138.46207%
+				Health: 128%
 				Jump Pack Acceleration Scalar: 90%
 				Jump Pack Cooldown Time: 35%
 				Jump Pack Knockback Scalar: 90%
@@ -975,7 +1008,7 @@ settings
 			Wrecking Ball
 			{
 				Adaptive Shield Cooldown Time: 27%
-				Ammunition Clip Size Scalar: 25%
+				Ammunition Clip Size Scalar: 28.5%
 				Damage Dealt: 275%
 				Damage Received: 48%
 				Grappling Claw Cooldown Time: 200%
@@ -1143,7 +1176,7 @@ settings
 				Healing Received: 40%
 				Health: 200%
 				Passive Health Regeneration: On
-				Repair Pack Cooldown Time: 80%
+				Repair Pack Cooldown Time: 66%
 				Role Passives: Off
 				Shield Bash Cooldown Time: 500%
 				Shield Bash Knockback Scalar: 80%
@@ -1179,7 +1212,7 @@ settings
 				Propulsors Maximum Time: 120%
 				Propulsors Recharge Rate: 60%
 				Role Passives: Off
-				Surging Strike Knockback Scalar: 16%
+				Surging Strike Knockback Scalar: 60%
 				Ultimate Generation - Combat Limit Break: 125%
 				Ultimate Generation - Passive Limit Break: 50%
 			}
@@ -1198,6 +1231,20 @@ settings
 				Role Passives: On
 				Ultimate Generation - Combat Self-Destruct: 150%
 				Ultimate Generation - Passive Self-Destruct: 120%
+			}
+
+			Doctrine
+			{
+				Ammunition Clip Size Scalar: 33.333%
+				Damage Dealt: 100%
+				Healing Dealt: 10%
+				Healing Received: 90%
+				Infuse Cooldown Time: 200%
+				Passive Health Regeneration: On
+				Role Passives: Off
+				Shrouded Momentum Cooldown Time: 100%
+				Ultimate Generation - Combat Deliverance: 125%
+				Ultimate Generation - Passive Deliverance: 50%
 			}
 
 			Domina
@@ -1340,11 +1387,27 @@ settings
 				Violent Leap Distance: 150%
 			}
 
+			Hudson
+			{
+				Ammunition Clip Size Scalar: 60%
+				Damage Dealt: 40%
+				Healing Received: 40%
+				Health: 200%
+				High Line Cooldown Time: 133%
+				Passive Health Regeneration: On
+				Role Passives: Off
+				Roughhouse Cooldown Time: 266%
+				Ultimate Generation - Combat Lights Out: 175%
+				Ultimate Generation - Passive Lights Out: 25%
+				Weatherproof Cooldown Time: 87%
+				Weatherproof Duration Scalar: 250%
+			}
+
 			Illari
 			{
 				Ammunition Clip Size Scalar: 28%
 				Damage Dealt: 80%
-				Healing Dealt: 10%
+				Healing Dealt: 12%
 				Healing Pylon Cooldown Time: 72%
 				Health: 80%
 				Outburst Cooldown Time: 150%
@@ -1550,7 +1613,7 @@ settings
 				Biotic Orb Cooldown Time: 188%
 				Biotic Orb Max Damage Scalar: 40%
 				Damage Dealt: 60%
-				Fade Cooldown Time: 150%
+				Fade Cooldown Time: 128.5%
 				Healing Dealt: 50%
 				Healing Received: 85%
 				Health: 111.11072%
@@ -1666,7 +1729,7 @@ settings
 			Shion
 			{
 				Ammunition Clip Size Scalar: 66%
-				Damage Dealt: 85%
+				Damage Dealt: 80%
 				Evade Distance Scalar: 150%
 				Execution Cooldown Time: 200%
 				Healing Received: 80%
@@ -1850,10 +1913,10 @@ settings
 			Winston
 			{
 				Ammunition Clip Size Scalar: 30%
-				Barrier Projector Cooldown Time: 200%
+				Barrier Projector Cooldown Time: 154.545%
 				Damage Dealt: 66%
 				Healing Received: 40%
-				Health: 107.6922%
+				Health: 100%
 				Jump Pack Cooldown Time: 140%
 				Jump Pack Knockback Scalar: 16%
 				Passive Health Regeneration: On
@@ -1874,7 +1937,7 @@ settings
 				Health: 125%
 				Minefield Knockback Scalar: 0%
 				Passive Health Regeneration: On
-				Piledriver Cooldown Time: 200%
+				Piledriver Cooldown Time: 228.5%
 				Role Passives: Off
 				Ultimate Duration: 90%
 				Ultimate Generation - Combat Minefield: 135%
@@ -2039,6 +2102,7 @@ subroutines
 	8: ReceiveBurnDamage
 	9: DealBurnDamage
 	10: ClearBurnDamage
+	11: BossRamJumpSet
 }
 
 rule("CORE: (TIMER) SET START TIME")
@@ -3307,6 +3371,14 @@ rule("CORE: (TEAM) ALL - GENERAL SWITCH")
 			Destroy Effect(Event Player.PlayerFX_2);
 			Destroy Effect(Event Player.PlayerFX_3);
 			Set Max Health(Event Player, 100);
+			Wait(0.016, Ignore Condition);
+			Skip If(Hero Of(Event Player) == Hero(Mercy), 1);
+			Stop Healing Modification(Event Player.self_healing);
+			If(Hero Of(Event Player) == Hero(Jetpack Cat));
+				Set Knockback Dealt(Event Player, 0);
+			Else If(Hero Of(Event Player) == Hero(Wrecking Ball));
+				Set Ultimate Charge(Event Player, 15);
+			End;
 		End;
 		Wait(0.016, Ignore Condition);
 		If(Hero Of(Event Player) == Hero(Illari) || Hero Of(Event Player) == Hero(Jetpack Cat));
@@ -4332,7 +4404,6 @@ rule("CORE: (BOSS) REAP - ABILITY HUD")
 			"WRAITH FORM"), Left, 1, Color(White), Color(White), Color(Red), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 		Event Player.Ability_Toggle = True;
-		Set Ability Cooldown(Event Player, Button(Secondary Fire), 1000);
 	}
 }
 
@@ -6502,7 +6573,7 @@ rule("CORE: INITIALIZE ROLES (GLOBAL A)")
 
 	actions
 	{
-		Global.A[1] = Array(Hero(Brigitte), Hero(Domina), Hero(D.Mon), Hero(Reinhardt), Hero(Sigma), Hero(Winston), Hero(Ramattra));
+		Global.A[1] = Array(Hero(Brigitte), Hero(Domina), Hero(D.Mon), Hero(Reinhardt), Hero(Sigma), Hero(Winston), Hero(Ramattra), Hero(Hudson));
 		Global.A[2] = Array(Hero(Doomfist), Hero(Junkrat), Hero(Junker Queen), Hero(Cassidy), Hero(Mei), Hero(Emre), Hero(Orisa), Hero(
 			Roadhog), Hero(Symmetra), Hero(Wrecking Ball), Hero(Mauga), Hero(Hazard), Hero(Vendetta), Hero(Venture));
 		Global.A[3] = Array(Hero(Echo), Hero(Widowmaker), Hero(Tracer), Hero(Sojourn), Hero(Ashe), Hero(Bastion), Hero(Reaper), Hero(
@@ -7331,7 +7402,7 @@ rule("MAPS: set threshold list 1")
 	{
 		Skip If(Current Map != Map(Black Forest) && Current Map != Map(Black Forest Winter), 1);
 		Global.Enviro_Threshold = 8.500;
-		Skip If(Current Map != Map(Blizzard World) && Current Map != Map(Blizzard World Winter), 1);
+		Skip If(Current Map != Map(Blizzard World), 1);
 		Global.Enviro_Threshold = -2.750;
 		Skip If(Current Map != Map(Castillo), 1);
 		Global.Enviro_Threshold = 31;
@@ -8022,6 +8093,8 @@ rule("CORE: (TEAM) ZAR - SPAWN ABILITY HUD")
 	}
 }
 
+
+
 rule("BUG FIX: (TEAM) VENTURE - DRILL DASH COOLDOWN BUG")
 {
 	event
@@ -8039,6 +8112,30 @@ rule("BUG FIX: (TEAM) VENTURE - DRILL DASH COOLDOWN BUG")
 	actions
 	{
 		Set Ability Cooldown(Event Player, Button(Secondary Fire), 6);
+	}
+}
+
+rule("BUG FIX: (TEAM) HUDSON - ROUGHHOUSE COOLDOWN BUG")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Event Player.Ability_Bool == False;
+		(Ability Cooldown(Event Player, Button(Ability 2)) < 8 && Ability Cooldown(Event Player, Button(Ability 2)) > 7) == True;
+	}
+
+	actions
+	{
+		Set Ability Cooldown(Event Player, Button(Ability 2), 16);
+		Event Player.Ability_Bool = True;
+		Wait Until(Ability Cooldown(Event Player, Button(Ability 2)) == 0, 16);
+		Event Player.Ability_Bool = False;
 	}
 }
 
@@ -10734,7 +10831,9 @@ rule("CORE: (BOSS) WINSTON - HEALTH")
 	{
 		Remove Health Pool From Player(Global.BOSS_HealthPools[0]);
 		Remove Health Pool From Player(Global.BOSS_HealthPools[1]);
-		Add Health Pool To Player(Event Player, Armor, 17.305, True, False);
+		Add Health Pool To Player(Event Player, Health, 23, True, False);
+		Global.BOSS_HealthPools[0] = Last Created Health Pool;
+		Add Health Pool To Player(Event Player, Armor, 19, True, False);
 		Global.BOSS_HealthPools[1] = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
@@ -10759,11 +10858,13 @@ rule("CORE: (BOSS) WINSTON - RAGE HP")
 
 	actions
 	{
-		Set Max Health(Event Player, 90.605);
+		Remove Health Pool From Player(Global.BOSS_HealthPools[2]);
+		Add Health Pool To Player(Event Player, Health, 4, True, False);
+		Global.BOSS_HealthPools[2] = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 		Wait Until(!Is Using Ultimate(Event Player), 4.100);
-		Set Max Health(Event Player, 100);
+		Remove Health Pool From Player(Global.BOSS_HealthPools[2]);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
@@ -10855,7 +10956,7 @@ rule("CORE: (TEAM) General - SIZE")
 	conditions
 	{
 		Has Spawned(Event Player) == True;
-		Array Contains(Array(Hero(Winston), Hero(Brigitte), Hero(D.Va), Hero(D.Mon), Hero(Torbjörn), Hero(Ramattra), Hero(Orisa), Hero(Sigma), Hero(
+		Array Contains(Array(Hero(Winston), Hero(Brigitte), Hero(D.Va), Hero(D.Mon), Hero(Hudson), Hero(Torbjörn), Hero(Ramattra), Hero(Orisa), Hero(Sigma), Hero(
 			Bastion), Hero(Zarya), Hero(Doomfist), Hero(Hazard)), Hero Of(Event Player)) != True;
 	}
 
@@ -12160,6 +12261,29 @@ rule("CORE: (TEAM) RAM - HOT LOOP")
 	}
 }
 
+rule("CORE: (TEAM) HUDSON - HOT LOOP")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Is Firing Secondary(Event Player) == True;
+	}
+
+	actions
+	{
+		Heal(Filtered Array(Players Within Radius(Eye Position(Event Player), 8, Team 2, Surfaces And Enemy Barriers), Is Alive(Current Array Element)), Event Player, 13.5);
+		Wait(0.225, Abort When False);
+		Play Effect(All Players(All Teams), Heal Target Active Effect, Color(White), Event Player, 1);
+		Loop If Condition Is True;
+	}
+}
+
 rule("CORE: (TEAM) RAM - DEAD PASSIVE AOE")
 {
 	event
@@ -12348,6 +12472,31 @@ rule("CORE: (TEAM) RAM - DRAW AOE RING")
 		Wait(0.016, Ignore Condition);
 		Create Effect(All Players(Team 2), Ring, Color(Purple), Event Player, Event Player.primary_charge, Visible To Position and Radius);
 		Event Player.PlayerFX_0 = Last Created Entity;
+	}
+}
+
+rule("CORE: (TEAM) HUDSON - DRAW AOE RING")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Is Firing Secondary(Event Player) == True;
+	}
+
+	actions
+	{
+		Destroy Effect(Event Player.PlayerFX_0);
+		Wait(0.016, Ignore Condition);
+		Create Effect(All Players(Team 2), Ring, Color(Yellow), Event Player, 8, Visible To Position and Radius);
+		Event Player.PlayerFX_0 = Last Created Entity;
+		Wait Until(!Is Firing Secondary(Event Player), 5);
+		Destroy Effect(Event Player.PlayerFX_0);
 	}
 }
 
@@ -12557,6 +12706,30 @@ rule("CORE: (TEAM) DOOM - SIZE")
 	}
 }
 
+rule("CORE: (TEAM) HUDSON - SPAWN")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	actions
+	{
+		Start Scaling Player(Event Player, 1.10, False);
+		Start Scaling Barriers(Event Player, 1.12, False);
+		Event Player.Ability_Bool = False;
+		Destroy HUD Text(Event Player.team_abilityHUD[0]);
+		Destroy Progress Bar HUD Text(Event Player.team_abilityHUD[0]);
+		Create HUD Text(Event Player, Ability Icon String(Hero(Hudson), Button(Secondary Fire)), Custom String(
+			"DEFENSIVE HEALING"), Custom String("Allies in range: {0}", Count Of(Remove From Array(
+			Players Within Radius(Eye Position(Event Player), 8, Team 2, Surfaces And Enemy Barriers),
+			Event Player))), Left, 10, Color(Yellow), Color(Yellow), Color(White),
+			Visible To and String, Default Visibility);
+	}
+}
+
 rule("CORE: (TEAM) REIN: HEALTH")
 {
 	event
@@ -12635,6 +12808,7 @@ rule("CORE: (TEAM) D.MON: MECH HEALTH")
 		Heal(Event Player, Null, 10000);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
+		Event Player.Ability_Bool = False;
 	}
 }
 
@@ -13582,7 +13756,6 @@ rule("CORE: (TEAM) REAP - SPAWN ABILITY HUD")
 		Destroy Effect(Event Player.PlayerFX_2);
 		Destroy Effect(Event Player.PlayerFX_3);
 		Event Player.secondary_charge = 0;
-		Set Ability Cooldown(Event Player, Button(Secondary Fire), 999);
 	}
 }
 
@@ -14310,18 +14483,16 @@ rule("CORE: (TEAM) WINSTON: HEALTH / SIZE")
 	{
 		Start Scaling Player(Event Player, 1, False);
 		Start Scaling Barriers(Event Player, 0.750, False);
-		Remove Health Pool From Player(Event Player.armour_pool);
+		
 		Remove Health Pool From Player(Event Player.health_pool);
-		Add Health Pool To Player(Event Player, Health, 7.693, True, False);
+		Add Health Pool To Player(Event Player, Health, 25, True, False);
 		Event Player.health_pool = Last Created Health Pool;
-		Add Health Pool To Player(Event Player, Armor, 5.770, True, False);
-		Event Player.armour_pool = Last Created Health Pool;
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
 }
 
-rule("CORE: (TEAM) WINSTON: OFF RAGE +SHIELDS")
+rule("CORE: (TEAM) WINSTON: OFF RAGE ADD SHIELDS+ARMOR")
 {
 	event
 	{
@@ -14337,17 +14508,19 @@ rule("CORE: (TEAM) WINSTON: OFF RAGE +SHIELDS")
 
 	actions
 	{
+		Remove Health Pool From Player(Event Player.armour_pool);
 		Remove Health Pool From Player(Event Player.shield_pool);
-		Set Max Health(Event Player, 100);
+		Add Health Pool To Player(Event Player, Armor, 25, True, False);
+		Event Player.armour_pool = Last Created Health Pool;
 		Add Health Pool To Player(Event Player, Shields, 100, True, False);
 		Event Player.shield_pool = Last Created Health Pool;
-		Heal(Event Player, Null, 100);
+		Heal(Event Player, Null, 250);
 		Event Player.base_health = Max Health(Event Player);
 		Event Player.base_shields = Max Health Of Type(Event Player, Shields);
 	}
 }
 
-rule("CORE: (TEAM) WINSTON: ON RAGE X-SHIELDS")
+rule("CORE: (TEAM) WINSTON: ON RAGE REMOVE SHIELDS+ARMOR")
 {
 	event
 	{
@@ -14363,9 +14536,8 @@ rule("CORE: (TEAM) WINSTON: ON RAGE X-SHIELDS")
 
 	actions
 	{
+		Remove Health Pool From Player(Event Player.armour_pool);
 		Remove Health Pool From Player(Event Player.shield_pool);
-		Set Max Health(Event Player, 93.18965);
-		Heal(Event Player, Null, 10);
 	}
 }
 
@@ -16823,6 +16995,26 @@ rule("CORE: (TEAM) REAP - LOSE ENERGY")
 	}
 }
 
+rule("BUG FIX: (ALL) REAPER - DIRE TRIGGERS")
+{
+	event
+	{
+		Ongoing - Each Player;
+		All;
+		Reaper;
+	}
+
+	conditions
+	{
+		Ability Cooldown(Event Player, Button(Secondary Fire)) < 100;
+	}
+
+	actions
+	{
+		Set Ability Cooldown(Event Player, Button(Secondary Fire), 999);
+	}
+}
+
 rule("CORE: (BOSS) ALL - BERSERK")
 {
 	event
@@ -18549,17 +18741,8 @@ rule("CORE: (BOSS) RAM SPAWN")
 
 	actions
 	{
-		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Destroy HUD Text(Event Player.charge_hud);
-		Create HUD Text(All Players(Team 1), Input Binding String(Button(Ability 1)), Custom String("PRESS TO CHARGE:"), Custom String(
-			"NEMESIS JUMP"), Left, 1, Color(White), Color(White), Color(Rose), Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Stop Chasing Player Variable(Event Player, primary_charge);
-		Stop Chasing Player Variable(Event Player, secondary_charge);
-		Event Player.primary_charge = 0;
-		Event Player.secondary_charge = 0;
-		Event Player.Ability_Bool = False;
-		Event Player.Ability_Toggle = True;
+		Call Subroutine(BossRamJumpSet);
 	}
 }
 
@@ -18685,9 +18868,24 @@ rule("CORE: (BOSS) RAM JUMP RESET")
 
 	actions
 	{
-		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Play Effect(Event Player, Buff Impact Sound, Color(White), Event Player, 25);
+		Call Subroutine(BossRamJumpSet);
+	}
+}
+
+rule("SUB: (BOSS) RAM JUMP SET")
+{
+	event
+	{
+		Subroutine;
+		BossRamJumpSet;
+	}
+
+	actions
+	{
 		Destroy HUD Text(Global.BOSS_AbilityKey);
+		Destroy HUD Text(Event Player.charge_hud[0]);
+		Destroy Progress Bar HUD Text(Event Player.charge_hud[1]);
 		Create HUD Text(All Players(Team 1), Input Binding String(Button(Ability 1)), Custom String("PRESS TO CHARGE:"), Custom String(
 			"NEMESIS JUMP"), Left, 1, Color(White), Color(White), Color(Rose), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
@@ -18695,6 +18893,7 @@ rule("CORE: (BOSS) RAM JUMP RESET")
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Event Player.primary_charge = 0;
 		Event Player.secondary_charge = 0;
+		Event Player.Ability_Bool = False;
 		Event Player.Ability_Toggle = True;
 	}
 }
@@ -18992,6 +19191,7 @@ rule("CORE: (BOSS) RAM RESPAWN")
 	actions
 	{
 		Skip If(!Is Waiting For Players, 6);
+		Call Subroutine(BossRamJumpSet);
 		Wait Until(Is Alive(Event Player), 8);
 		Skip If(Hero Of(Event Player) != Hero(Ramattra), 4);
 		Wait(4, Ignore Condition);
@@ -19445,6 +19645,91 @@ rule("CORE: (TEAM) VENDETTA ULT LOOP")
 	}
 }
 
+rule("CORE: (TEAM) Doctrine - Spawn")
+{
+    event
+    {
+        Ongoing - Each Player;
+        Team 2;
+        Doctrine;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+		Destroy HUD Text(Event Player.team_abilityHUD[0]);
+		Destroy Progress Bar HUD Text(Event Player.team_abilityHUD[0]);
+		Create HUD Text(Event Player, Custom String("{0} {1}/{2}", Ability Icon String(Hero(Doctrine), Button(Primary Fire)), Round To Integer(Event Player.primary_charge, Up), 6), Custom String("CHARGE ON DAMAGE"), Custom String("Empowered Scepter"), Left, 10, Color(Orange), Color(White), Color(Yellow), Visible To and String, Default Visibility);
+		Event Player.team_abilityHUD[0] = Last Text ID;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Charge on Damage")
+{
+    event
+    {
+        Player Dealt Damage;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        Event Ability == Button(Primary Fire);
+        Event Player.primary_charge < 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge += 1;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Reload Resets Charge")
+{
+    event
+    {
+        Ongoing - Each Player;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        (Is Reloading(Event Player) || Is Dead(Event Player)) == True;
+		Event Player.primary_charge < 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Empowered Healing")
+{
+    event
+    {
+        Player Dealt Healing;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        Event Ability == Button(Primary Fire);
+        Event Player.primary_charge == 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+        Heal(Healee, Healer, Healee.base_health * 0.5);
+        Skip If(Healee.Z[3] != 1 && !Array Contains(Array(Hero(Bastion), Hero(Torbjörn), Hero(Zarya), Hero(D.Va)), Hero Of(Healee)), 1);
+        Heal(Healee, Healer, Healee.base_health * 0.75);
+    }
+}
+
 rule("CORE: (TEAM) ANRAN - SPAWN")
 {
 	event
@@ -19627,6 +19912,35 @@ rule("CORE: (BOSS) ALL - DAMAGE RECEIVED")
 	{
 		Global.BossDamageReceived = 100;
 		Set Damage Received(Event Player, Global.BossDamageReceived);
+	}
+}
+
+rule("CORE: (TEAM) D.MON SURGING STRIKE COOLDOWN")
+{
+	event
+	{
+		Ongoing - Each Player;
+		All;
+		D.Mon;
+	}
+
+	conditions
+	{
+		Is Button Held(Event Player, Button(Primary Fire)) == True;
+		Is Button Held(Event Player, Button(Secondary Fire)) == True;
+		Is Alive(Event Player) == True;
+	}
+
+	actions
+	{
+		Wait(0.500, Ignore Condition);
+		If(Ability Cooldown(Event Player, Button(Primary Fire)) > 0 && Event Player.Ability_Bool == False);
+			Set Ability Cooldown(Event Player, Button(Primary Fire), 25);
+			Event Player.Ability_Bool = True;
+			Wait Until(Ability Cooldown(Event Player, Button(Primary Fire)) == 0, 25);
+			Abort If(Hero Of(Event Player) != Hero(D.Mon));
+			Event Player.Ability_Bool = False;
+		End;
 	}
 }
 
