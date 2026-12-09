@@ -223,14 +223,14 @@ settings
 
 			Doctrine
 			{
-				Damage Dealt: 250%
+				Damage Dealt: 208.333%
 				Health: 400%
 				Infuse Cooldown Time: 10%
 				Invigorating Drones: Off
 				Passive Health Regeneration: On
 				Role Passives: Off
-				Shrouded Momentum Cooldown Time: 30%
-				Shrouded Momentum Duration Scalar: 138%
+				Shrouded Momentum Cooldown Time: 37.5%
+				Shrouded Momentum Duration Scalar: 161%
 				Ultimate Generation - Passive Deliverance: 0%
 			}
 
@@ -388,8 +388,22 @@ settings
 
 			Hudson
 			{
+				Ammunition Clip Size Scalar: 80%
+				Damage Dealt: 225%
+				Damage Received: 40%
+				Healing Received: 10%
 				Health: 363.63636%
+				High Line Cooldown Time: 50%
+				High Line Duration Scalar: 250%
+				Jump Vertical Speed: 110%
+				Movement Gravity: 90%
+				Movement Speed: 110%
 				Passive Health Regeneration: On
+				Role Passives: On
+				Roughhouse Cooldown Time: 50%
+				Ultimate Generation - Combat Lights Out: 150%
+				Ultimate Generation - Passive Lights Out: 0%
+				Weatherproof Cooldown Time: 150%
 			}
 
 			Illari
@@ -1223,13 +1237,16 @@ settings
 
 			Doctrine
 			{
-				Damage Dealt: 93.75%
-				Healing Dealt: 25%
-				Healing Received: 100%
-				Infuse Cooldown Time: 88%
+				Ammunition Clip Size Scalar: 33.333%
+				Damage Dealt: 100%
+				Healing Dealt: 10%
+				Healing Received: 90%
+				Infuse Cooldown Time: 200%
 				Passive Health Regeneration: On
 				Role Passives: Off
-				Shrouded Momentum Cooldown Time: 80%
+				Shrouded Momentum Cooldown Time: 100%
+				Ultimate Generation - Combat Deliverance: 125%
+				Ultimate Generation - Passive Deliverance: 50%
 			}
 
 			Domina
@@ -1374,8 +1391,18 @@ settings
 
 			Hudson
 			{
+				Ammunition Clip Size Scalar: 60%
+				Damage Dealt: 40%
+				Healing Received: 40%
 				Health: 200%
+				High Line Cooldown Time: 133%
 				Passive Health Regeneration: On
+				Role Passives: Off
+				Roughhouse Cooldown Time: 266%
+				Ultimate Generation - Combat Lights Out: 175%
+				Ultimate Generation - Passive Lights Out: 25%
+				Weatherproof Cooldown Time: 87%
+				Weatherproof Duration Scalar: 250%
 			}
 
 			Illari
@@ -7756,7 +7783,7 @@ rule("CORE: (MSGS) TEAM HUD ERASE")
 
 	conditions
 	{
-		Array Contains(Array(Hero(Doomfist), Hero(Doctrine), Hero(D.Mon), Hero(Jetpack Cat), Hero(Roadhog), Hero(Mauga), Hero(Illari), Hero(Mercy), Hero(Torbjörn), Hero(Sojourn), Hero(Orisa), Hero(Domina), Hero(Mizuki), Hero(Hazard), Hero(Sierra), Hero(Shion)), Hero Of(Event Player)) == True;
+		Array Contains(Array(Hero(Doomfist), Hero(D.Mon), Hero(Jetpack Cat), Hero(Roadhog), Hero(Mauga), Hero(Illari), Hero(Mercy), Hero(Torbjörn), Hero(Sojourn), Hero(Orisa), Hero(Domina), Hero(Mizuki), Hero(Hazard), Hero(Sierra), Hero(Shion)), Hero Of(Event Player)) == True;
 	}
 
 	actions
@@ -8179,6 +8206,8 @@ rule("CORE: (TEAM) ZAR - SPAWN ABILITY HUD")
 	}
 }
 
+
+
 rule("BUG FIX: (TEAM) VENTURE - DRILL DASH COOLDOWN BUG")
 {
 	event
@@ -8196,6 +8225,30 @@ rule("BUG FIX: (TEAM) VENTURE - DRILL DASH COOLDOWN BUG")
 	actions
 	{
 		Set Ability Cooldown(Event Player, Button(Secondary Fire), 6);
+	}
+}
+
+rule("BUG FIX: (TEAM) HUDSON - ROUGHHOUSE COOLDOWN BUG")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Event Player.Ability_Bool == False;
+		(Ability Cooldown(Event Player, Button(Ability 2)) < 8 && Ability Cooldown(Event Player, Button(Ability 2)) > 7) == True;
+	}
+
+	actions
+	{
+		Set Ability Cooldown(Event Player, Button(Ability 2), 16);
+		Event Player.Ability_Bool = True;
+		Wait Until(Ability Cooldown(Event Player, Button(Ability 2)) == 0, 16);
+		Event Player.Ability_Bool = False;
 	}
 }
 
@@ -11037,7 +11090,7 @@ rule("CORE: (TEAM) General - SIZE")
 	conditions
 	{
 		Has Spawned(Event Player) == True;
-		Array Contains(Array(Hero(Winston), Hero(Brigitte), Hero(D.Va), Hero(D.Mon), Hero(Torbjörn), Hero(Ramattra), Hero(Orisa), Hero(Sigma), Hero(
+		Array Contains(Array(Hero(Winston), Hero(Brigitte), Hero(D.Va), Hero(D.Mon), Hero(Hudson), Hero(Torbjörn), Hero(Ramattra), Hero(Orisa), Hero(Sigma), Hero(
 			Bastion), Hero(Zarya), Hero(Doomfist), Hero(Hazard)), Hero Of(Event Player)) != True;
 	}
 
@@ -12286,6 +12339,29 @@ rule("CORE: (TEAM) RAM - HOT LOOP")
 	}
 }
 
+rule("CORE: (TEAM) HUDSON - HOT LOOP")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Is Firing Secondary(Event Player) == True;
+	}
+
+	actions
+	{
+		Heal(Filtered Array(Players Within Radius(Eye Position(Event Player), 8, Team 2, Surfaces And Enemy Barriers), Is Alive(Current Array Element)), Event Player, 13.5);
+		Wait(0.225, Abort When False);
+		Play Effect(All Players(All Teams), Heal Target Active Effect, Color(White), Event Player, 1);
+		Loop If Condition Is True;
+	}
+}
+
 rule("CORE: (TEAM) RAM - DEAD PASSIVE AOE")
 {
 	event
@@ -12473,6 +12549,31 @@ rule("CORE: (TEAM) RAM - DRAW AOE RING")
 		Wait(0.016, Ignore Condition);
 		Create Effect(All Players(Team 2), Ring, Color(Purple), Event Player, Event Player.primary_charge, Visible To Position and Radius);
 		Event Player.PlayerFX_0 = Last Created Entity;
+	}
+}
+
+rule("CORE: (TEAM) HUDSON - DRAW AOE RING")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	conditions
+	{
+		Is Firing Secondary(Event Player) == True;
+	}
+
+	actions
+	{
+		Destroy Effect(Event Player.PlayerFX_0);
+		Wait(0.016, Ignore Condition);
+		Create Effect(All Players(Team 2), Ring, Color(Yellow), Event Player, 8, Visible To Position and Radius);
+		Event Player.PlayerFX_0 = Last Created Entity;
+		Wait Until(!Is Firing Secondary(Event Player), 5);
+		Destroy Effect(Event Player.PlayerFX_0);
 	}
 }
 
@@ -12664,6 +12765,30 @@ rule("CORE: (TEAM) DOOM - SIZE")
 	{
 		Start Scaling Player(Event Player, 0.888, False);
 		Start Scaling Barriers(Event Player, 1, False);
+	}
+}
+
+rule("CORE: (TEAM) HUDSON - SPAWN")
+{
+	event
+	{
+		Ongoing - Each Player;
+		Team 2;
+		Hudson;
+	}
+
+	actions
+	{
+		Start Scaling Player(Event Player, 1.12, False);
+		Start Scaling Barriers(Event Player, 1.12, False);
+		Event Player.Ability_Bool = False;
+		Destroy HUD Text(Event Player.team_abilityHUD[0]);
+		Destroy Progress Bar HUD Text(Event Player.team_abilityHUD[0]);
+		Create HUD Text(Event Player, Ability Icon String(Hero(Hudson), Button(Secondary Fire)), Custom String(
+			"DEFENSIVE HEALING"), Custom String("Allies in range: {0}", Count Of(Remove From Array(
+			Players Within Radius(Eye Position(Event Player), 8, Team 2, Surfaces And Enemy Barriers),
+			Event Player))), Left, 10, Color(Yellow), Color(Yellow), Color(White),
+			Visible To and String, Default Visibility);
 	}
 }
 
@@ -19454,6 +19579,91 @@ rule("CORE: (TEAM) VENDETTA ULT LOOP")
 		Event Player.team_abilityHUD[0] = Last Text ID;
 		Abort If Condition Is False;
 	}
+}
+
+rule("CORE: (TEAM) Doctrine - Spawn")
+{
+    event
+    {
+        Ongoing - Each Player;
+        Team 2;
+        Doctrine;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+		Destroy HUD Text(Event Player.team_abilityHUD[0]);
+		Destroy Progress Bar HUD Text(Event Player.team_abilityHUD[0]);
+		Create HUD Text(Event Player, Custom String("{0} {1}/{2}", Ability Icon String(Hero(Doctrine), Button(Primary Fire)), Round To Integer(Event Player.primary_charge, Up), 6), Custom String("CHARGE ON DAMAGE"), Custom String("Empowered Scepter"), Left, 10, Color(Orange), Color(White), Color(Yellow), Visible To and String, Default Visibility);
+		Event Player.team_abilityHUD[0] = Last Text ID;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Charge on Damage")
+{
+    event
+    {
+        Player Dealt Damage;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        Event Ability == Button(Primary Fire);
+        Event Player.primary_charge < 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge += 1;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Reload Resets Charge")
+{
+    event
+    {
+        Ongoing - Each Player;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        (Is Reloading(Event Player) || Is Dead(Event Player)) == True;
+		Event Player.primary_charge < 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+    }
+}
+
+rule("CORE: (TEAM) Doctrine - Empowered Healing")
+{
+    event
+    {
+        Player Dealt Healing;
+        Team 2;
+        Doctrine;
+    }
+
+    conditions
+    {
+        Event Ability == Button(Primary Fire);
+        Event Player.primary_charge == 6;
+    }
+
+    actions
+    {
+        Event Player.primary_charge = 0;
+        Heal(Healee, Healer, Healee.base_health * 0.5);
+        Skip If(Healee.Z[3] != 1 && !Array Contains(Array(Hero(Bastion), Hero(Torbjörn), Hero(Zarya), Hero(D.Va)), Hero Of(Healee)), 1);
+        Heal(Healee, Healer, Healee.base_health * 0.75);
+    }
 }
 
 rule("CORE: (TEAM) ANRAN - SPAWN")
