@@ -2107,6 +2107,7 @@ subroutines
 	8: ReceiveBurnDamage
 	9: DealBurnDamage
 	10: ClearBurnDamage
+	11: BossRamJumpSet
 }
 
 rule("CORE: (TIMER) SET START TIME")
@@ -3461,6 +3462,8 @@ rule("CORE: (TEAM) ALL - GENERAL SWITCH")
 			Destroy Effect(Event Player.PlayerFX_3);
 			Set Max Health(Event Player, 100);
 			Wait(0.016, Ignore Condition);
+			Skip If(Hero Of(Event Player) == Hero(Mercy), 1);
+			Stop Healing Modification(Event Player.self_healing);
 			If(Hero Of(Event Player) == Hero(Jetpack Cat));
 				Set Knockback Dealt(Event Player, 0);
 			Else If(Hero Of(Event Player) == Hero(Wrecking Ball));
@@ -4515,7 +4518,6 @@ rule("CORE: (BOSS) REAP - ABILITY HUD")
 			"WRAITH FORM"), Left, 1, Color(White), Color(White), Color(Red), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
 		Event Player.Ability_Toggle = True;
-		Set Ability Cooldown(Event Player, Button(Secondary Fire), 1000);
 	}
 }
 
@@ -12779,7 +12781,7 @@ rule("CORE: (TEAM) HUDSON - SPAWN")
 
 	actions
 	{
-		Start Scaling Player(Event Player, 1.12, False);
+		Start Scaling Player(Event Player, 1.10, False);
 		Start Scaling Barriers(Event Player, 1.12, False);
 		Event Player.Ability_Bool = False;
 		Destroy HUD Text(Event Player.team_abilityHUD[0]);
@@ -13768,7 +13770,6 @@ rule("CORE: (TEAM) REAP - SPAWN ABILITY HUD")
 		Destroy Effect(Event Player.PlayerFX_2);
 		Destroy Effect(Event Player.PlayerFX_3);
 		Event Player.secondary_charge = 0;
-		Set Ability Cooldown(Event Player, Button(Secondary Fire), 999);
 	}
 }
 
@@ -16976,6 +16977,26 @@ rule("CORE: (TEAM) REAP - LOSE ENERGY")
 	}
 }
 
+rule("BUG FIX: (ALL) REAPER - DIRE TRIGGERS")
+{
+	event
+	{
+		Ongoing - Each Player;
+		All;
+		Reaper;
+	}
+
+	conditions
+	{
+		Ability Cooldown(Event Player, Button(Secondary Fire)) < 100;
+	}
+
+	actions
+	{
+		Set Ability Cooldown(Event Player, Button(Secondary Fire), 999);
+	}
+}
+
 rule("CORE: (BOSS) ALL - BERSERK")
 {
 	event
@@ -18688,17 +18709,8 @@ rule("CORE: (BOSS) RAM SPAWN")
 
 	actions
 	{
-		Destroy HUD Text(Global.BOSS_AbilityKey);
 		Destroy HUD Text(Event Player.charge_hud);
-		Create HUD Text(All Players(Team 1), Input Binding String(Button(Ability 1)), Custom String("PRESS TO CHARGE:"), Custom String(
-			"NEMESIS JUMP"), Left, 1, Color(White), Color(White), Color(Rose), Visible To and String, Default Visibility);
-		Global.BOSS_AbilityKey = Last Text ID;
-		Stop Chasing Player Variable(Event Player, primary_charge);
-		Stop Chasing Player Variable(Event Player, secondary_charge);
-		Event Player.primary_charge = 0;
-		Event Player.secondary_charge = 0;
-		Event Player.Ability_Bool = False;
-		Event Player.Ability_Toggle = True;
+		Call Subroutine(BossRamJumpSet);
 	}
 }
 
@@ -18821,9 +18833,24 @@ rule("CORE: (BOSS) RAM JUMP RESET")
 
 	actions
 	{
-		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Play Effect(Event Player, Buff Impact Sound, Color(White), Event Player, 25);
+		Call Subroutine(BossRamJumpSet);
+	}
+}
+
+rule("SUB: (BOSS) RAM JUMP SET")
+{
+	event
+	{
+		Subroutine;
+		BossRamJumpSet;
+	}
+
+	actions
+	{
 		Destroy HUD Text(Global.BOSS_AbilityKey);
+		Destroy HUD Text(Event Player.charge_hud[0]);
+		Destroy Progress Bar HUD Text(Event Player.charge_hud[1]);
 		Create HUD Text(All Players(Team 1), Input Binding String(Button(Ability 1)), Custom String("PRESS TO CHARGE:"), Custom String(
 			"NEMESIS JUMP"), Left, 1, Color(White), Color(White), Color(Rose), Visible To and String, Default Visibility);
 		Global.BOSS_AbilityKey = Last Text ID;
@@ -18831,6 +18858,7 @@ rule("CORE: (BOSS) RAM JUMP RESET")
 		Stop Chasing Player Variable(Event Player, secondary_charge);
 		Event Player.primary_charge = 0;
 		Event Player.secondary_charge = 0;
+		Event Player.Ability_Bool = False;
 		Event Player.Ability_Toggle = True;
 	}
 }
@@ -19129,6 +19157,7 @@ rule("CORE: (BOSS) RAM RESPAWN")
 	actions
 	{
 		Skip If(!Is Waiting For Players, 6);
+		Call Subroutine(BossRamJumpSet);
 		Wait Until(Is Alive(Event Player), 8);
 		Abort If(Hero Of(Event Player) != Hero(Ramattra));
 		Wait(4, Ignore Condition);
